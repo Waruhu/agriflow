@@ -1,0 +1,18 @@
+/* Global reset for AgriFlow SPA */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: radial-gradient(1200px 600px at 20% 0%, #dff3e6 0%, transparent 55%),
+    radial-gradient(900px 600px at 100% 10%, #dcecff 0%, transparent 50%),
+    #f6f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
